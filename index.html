@@ -80,6 +80,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);fl
 @media(max-width:560px){.stack{grid-template-columns:minmax(0,1fr)}}
 .stack .card{gap:8px}
 .stack h3{font-size:17px;color:var(--blue)}
+.stack .tags{margin-top:0}
 .contact{background:radial-gradient(ellipse 70% 90% at 80% 100%,#e255d030,transparent 70%),radial-gradient(ellipse 60% 90% at 10% 0%,#2a6cff40,transparent 70%),var(--bg)}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
 .contact h2{font-size:clamp(34px,5vw,56px)}
@@ -109,6 +110,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
  <symbol id="i-data" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 7l5-3 5 3-5 3zM11 7l5-3 5 3-5 3zM7 14l5-3 5 3-5 3zM3 7v5l5 3M21 7v5l-5 3M7 14v5l5 3 5-3v-5"/></symbol>
  <symbol id="i-ai" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/><path d="M9.5 14.5l1.3-5h.4l1.3 5M10 13h2.5M15 9.5v5"/></g></symbol>
  <symbol id="i-db" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></g></symbol>
+ <symbol id="i-box" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h15c1.5 0 2.5-1 3-2.5M3 12c0 4 3 7 8 7 5 0 8-3 9-7"/><path d="M5 9h3v3H5zM8 9h3v3H8zM11 9h3v3h-3zM8 6h3v3H8zM11 6h3v3h-3z"/></g></symbol>
  <symbol id="i-api" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
  <symbol id="i-pay" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></g></symbol>
  <symbol id="i-flow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><path d="M7 6h10M6 8l5 8M18 8l-5 8"/></g></symbol>
@@ -131,8 +133,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
    <div class="ring"><img src="assets/retrato.jpg" alt="Foto de Tiago Mello" width="400" height="400"></div>
    <div>
     <h1>Tiago Mello</h1>
-    <p class="role">Engenheiro de Software Especialista · Python, Dados &amp; IA</p>
-    <p class="lead">Transformo dados em inteligência e inovação. Construo APIs escaláveis, microsserviços, integrações entre sistemas e pipelines de dados em nuvem, com código limpo, seguro e fácil de manter, focado em gerar valor real para o negócio.</p>
+    <p class="role">Engenheiro de Software Especialista · Python, Dados, IA &amp; Escalabilidade</p>
+    <p class="lead">Transformo dados em inteligência e inovação. Construo APIs e microsserviços conteinerizados com Docker, preparados para alta carga e alta demanda, além de integrações entre sistemas e pipelines de dados em nuvem, com código limpo, seguro e fácil de manter, focado em gerar valor real para o negócio.</p>
     <div class="ctas">
      <a class="btn wa" href="https://wa.me/5511927403232" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Conversar no WhatsApp</a>
      <a class="btn pri" href="mailto:tiagomello.info@icloud.com"><svg><use href="#i-mail"/></svg>Enviar e-mail</a>
@@ -154,7 +156,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
    <div class="txt">
     <h2 style="margin-bottom:22px">Sobre mim</h2>
     <p>Sou desenvolvedor Python com experiência sólida na construção de APIs escaláveis, microsserviços e integrações entre sistemas. Crio backends com FastAPI, Flask e Django, automações de processos e soluções orientadas a dados.</p>
-    <p>Trabalho com ambientes em nuvem (AWS, GCP e Azure), otimização de performance e integrações seguras. Do banco de dados ao modelo de Machine Learning, meu foco é entregar soluções que funcionam em produção e se sustentam no longo prazo.</p>
+    <p>Trabalho com ambientes em nuvem (AWS, GCP e Azure), containers Docker, otimização de performance e integrações seguras, projetando sistemas que escalam horizontalmente e se mantêm estáveis sob alta carga. Do banco de dados ao modelo de Machine Learning, meu foco é entregar soluções que funcionam em produção e se sustentam no longo prazo.</p>
    </div>
    <div>
     <h3 style="margin-bottom:14px">Como posso ajudar</h3>
@@ -164,6 +166,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
      <li>Integrações de pagamento, Pix e financeiras</li>
      <li>Scraping, processamento de dados e pipelines ETL</li>
      <li>Otimização de performance e deploy em nuvem</li>
+     <li>Arquiteturas escaláveis com Docker para alta carga e alta demanda</li>
     </ul>
    </div>
   </div>
@@ -171,8 +174,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
 
  <section id="especialidades" class="band">
   <div class="wrap">
-   <div class="head"><h2>Especialidades</h2><p>As cinco frentes em que atuo, do código à infraestrutura e aos dados.</p></div>
-   <div class="grid g5" id="esp"></div>
+   <div class="head"><h2>Especialidades</h2><p>As frentes em que atuo, do código à infraestrutura e aos dados.</p></div>
+   <div class="grid" id="esp"></div>
   </div>
  </section>
 
@@ -214,6 +217,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
 const esp=[
  ["i-py","Python","Backends com FastAPI, Flask e Django, automações e scripts de dados com código limpo e testado.",["FastAPI","Flask","Django","Pandas"]],
  ["i-cloud","Cloud","Arquitetura e deploy em AWS, GCP e Azure, com containers, filas e foco em custo e performance.",["AWS","GCP","Azure","Docker"]],
+ ["i-box","Docker & Escalabilidade","Aplicações em containers Docker, prontas para escalar horizontalmente e suportar altas cargas e picos de demanda.",["Docker","Load balancing","Cache","Filas"]],
  ["i-data","Big Data","Pipelines de ingestão e transformação em escala, do dado bruto ao dado pronto para análise.",["ETL","Spark","Airflow"]],
  ["i-ai","Inteligência Artificial & Machine Learning","Modelos preditivos e soluções com IA integradas aos sistemas e processos da empresa.",["Scikit-learn","LLMs","MLOps"]],
  ["i-db","Bancos SQL, NoSQL & NewSQL","Modelagem, consultas e tuning em bancos relacionais, de documentos, chave-valor e distribuídos.",["PostgreSQL","MongoDB","Redis"]]
@@ -224,12 +228,12 @@ const port=[
  ["i-flow","Integração e automação","Conexão entre sistemas (ERPs, CRMs, planilhas, APIs) e automação de rotinas manuais repetitivas.",["Python","Filas","Redis"]],
  ["i-data","Scraping e pipelines ETL","Coleta, limpeza e carga de dados de várias fontes em bancos e data lakes, com agendamento e monitoramento.",["Scraping","ETL","PostgreSQL"]],
  ["i-ai","Dados e Machine Learning","Análises e modelos que transformam dados históricos em previsões e decisões para o negócio.",["Pandas","Scikit-learn","IA"]],
- ["i-cloud","Performance e nuvem","Otimização de consultas e serviços, deploy e escalabilidade em ambientes cloud.",["AWS","GCP","Azure"]]
+ ["i-box","Alta carga e escalabilidade","Sistemas conteinerizados com Docker que escalam horizontalmente, com cache, filas e balanceamento de carga para suportar alta demanda sem perder performance.",["Docker","Redis","Load balancing","AWS"]]
 ];
 const stk=[
  ["Linguagem e frameworks",["Python","FastAPI","Flask","Django"]],
  ["Bancos de dados",["PostgreSQL","MongoDB","Redis","SQL","NoSQL","NewSQL"]],
- ["Cloud e DevOps",["AWS","GCP","Azure","Docker"]],
+ ["Cloud, containers e escala",["AWS","GCP","Azure","Docker","Docker Compose","Load balancing","Cache","Filas"]],
  ["Dados e IA",["Big Data","ETL","Machine Learning","Inteligência Artificial"]]
 ];
 const tags=t=>'<div class="tags">'+t.map(x=>'<span>'+x+'</span>').join('')+'</div>';
